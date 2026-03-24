@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch Checkpoints and models
+*.pt
+*.pth
+*.ckpt
+
+# Output directories
+output/
+eval_results.json
+runs/
+detections/
+
+# Env & Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Dataset folders (users should provide their own)
+my_dataset/
+my_voc_dataset/
+DATA/
+dataset/
+*.zip
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
